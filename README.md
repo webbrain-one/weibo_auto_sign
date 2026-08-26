@@ -1,3 +1,5 @@
+
+
 # weibo_auto_sign
 微博自动签到超级话题
 
@@ -15,7 +17,7 @@ pip install requests
 
 ## 启动脚本
 ```python
-python weibo.sign.py
+python weibo_sign.py
 ```
  
  
